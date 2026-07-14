@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLADE & CO. — Premier Barbershop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">BLADE <span>&</span> CO.</a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#booking">Book</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav__cta" onclick="scrollTo('#booking')">Book a Cut</button>
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-text">SHARP</div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Est. 2009 · Downtown</p>
+      <h1 class="hero__headline">
+        Where <em>Precision</em><br />
+        Meets Style
+      </h1>
+      <p class="hero__sub">Classic craft. Modern edge. Every cut a statement.</p>
+      <div class="hero__actions">
+        <a href="#booking" class="btn btn--primary">Reserve Your Chair</a>
+        <a href="#services" class="btn btn--ghost">Our Services</a>
+      </div>
+    </div>
+    <div class="hero__stats">
+      <div class="stat"><span class="stat__num">15+</span><span class="stat__label">Years in Business</span></div>
+      <div class="stat__divider"></div>
+      <div class="stat"><span class="stat__num">4.9★</span><span class="stat__label">Average Rating</span></div>
+      <div class="stat__divider"></div>
+      <div class="stat"><span class="stat__num">8K+</span><span class="stat__label">Happy Clients</span></div>
+    </div>
+    <div class="hero__scroll-hint">scroll down</div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Every Visit, A Ritual</h2>
+      </div>
+      <div class="services__grid">
+        <div class="service-card">
+          <div class="service-card__icon">✦</div>
+          <h3>Classic Haircut</h3>
+          <p>Precision scissor or clipper cut tailored to your face shape and lifestyle. Includes consultation, wash, and style.</p>
+        </div>
+        <div class="service-card service-card--featured">
+          <div class="service-card__badge">Most Popular</div>
+          <div class="service-card__icon">◈</div>
+          <h3>Cut + Hot Shave</h3>
+          <p>The full experience. A sharp cut paired with a traditional straight-razor shave, hot towels, and pre-shave oil.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">⬡</div>
+          <h3>Beard Shaping</h3>
+          <p>Define, sculpt, and groom. We'll craft the beard line that works best for your bone structure.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">◇</div>
+          <h3>Kids' Cut</h3>
+          <p>Patient, gentle, and fun — a first-rate cut for the little ones. Ages 12 and under.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">▲</div>
+          <h3>Hair & Scalp Treatment</h3>
+          <p>Nourishing scalp massage and treatment oils to stimulate growth and restore shine. Add-on to any cut.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">◉</div>
+          <h3>Grey Blending</h3>
+          <p>Subtle, natural-looking colour that softens grey while keeping you looking like yourself — not dyed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header section-header--light">
+        <span class="section-tag section-tag--dark">Transparent Pricing</span>
+        <h2 class="section-title section-title--light">No Hidden Fees. Ever.</h2>
+      </div>
+      <div class="pricing__grid">
+
+        <div class="pricing-card">
+          <div class="pricing-card__head">
+            <h3>Essential</h3>
+            <p>For the straightforward gentleman</p>
+          </div>
+          <div class="pricing-card__body">
+            <ul class="price-list">
+              <li><span>Classic Haircut</span><span class="price">$32</span></li>
+              <li><span>Buzz Cut</span><span class="price">$22</span></li>
+              <li><span>Kids' Cut (12 &amp; under)</span><span class="price">$20</span></li>
+              <li><span>Beard Trim</span><span class="price">$18</span></li>
+              <li><span>Shape-Up / Edge</span><span class="price">$15</span></li>
+            </ul>
+          </div>
+          <a href="#booking" class="btn btn--outline">Book Essential</a>
+        </div>
+
+        <div class="pricing-card pricing-card--gold">
+          <div class="pricing-card__tag">Best Value</div>
+          <div class="pricing-card__head">
+            <h3>Signature</h3>
+            <p>The complete Blade &amp; Co. experience</p>
+          </div>
+          <div class="pricing-card__body">
+            <ul class="price-list">
+              <li><span>Cut + Hot Towel Shave</span><span class="price">$65</span></li>
+              <li><span>Cut + Beard Sculpt</span><span class="price">$55</span></li>
+              <li><span>Full Shave (no cut)</span><span class="price">$40</span></li>
+              <li><span>Scalp Treatment Add-on</span><span class="price">$20</span></li>
+              <li><span>Grey Blending</span><span class="price">$45</span></li>
+            </ul>
+          </div>
+          <a href="#booking" class="btn btn--primary">Book Signature</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-card__head">
+            <h3>Membership</h3>
+            <p>For regulars who expect the best</p>
+          </div>
+          <div class="pricing-card__body">
+            <ul class="price-list">
+              <li><span>Monthly (2 cuts/mo)</span><span class="price">$55/mo</span></li>
+              <li><span>Monthly (4 cuts/mo)</span><span class="price">$99/mo</span></li>
+              <li><span>Priority Booking</span><span class="price check">✓</span></li>
+              <li><span>10% Off Products</span><span class="price check">✓</span></li>
+              <li><span>Free Scalp Treatment</span><span class="price check">✓</span></li>
+            </ul>
+          </div>
+          <a href="#contact" class="btn btn--outline">Enquire</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="booking" id="booking">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Reservations</span>
+        <h2 class="section-title">Secure Your Seat</h2>
+        <p class="section-sub">Pick a barber, a service, and a time. We'll have everything ready when you arrive.</p>
+      </div>
+
+      <div class="booking__wrapper">
+        <!-- Step indicator -->
+        <div class="steps" id="steps">
+          <div class="step active" data-step="1"><span class="step__num">1</span><span class="step__label">Service</span></div>
+          <div class="step__line"></div>
+          <div class="step" data-step="2"><span class="step__num">2</span><span class="step__label">Barber & Date</span></div>
+          <div class="step__line"></div>
+          <div class="step" data-step="3"><span class="step__num">3</span><span class="step__label">Your Details</span></div>
+        </div>
+
+        <form class="booking-form" id="bookingForm" novalidate>
+
+          <!-- Step 1: Service -->
+          <div class="form-step active" id="step1">
+            <h3 class="form-step__title">Choose Your Service</h3>
+            <div class="service-selector">
+              <label class="service-option">
+                <input type="radio" name="service" value="Classic Haircut – $32" required />
+                <span class="service-option__card">
+                  <strong>Classic Haircut</strong>
+                  <em>$32</em>
+                </span>
+              </label>
+              <label class="service-option">
+                <input type="radio" name="service" value="Cut + Hot Shave – $65" required />
+                <span class="service-option__card">
+                  <strong>Cut + Hot Shave</strong>
+                  <em>$65</em>
+                </span>
+              </label>
+              <label class="service-option">
+                <input type="radio" name="service" value="Beard Shaping – $18" required />
+                <span class="service-option__card">
+                  <strong>Beard Shaping</strong>
+                  <em>$18</em>
+                </span>
+              </label>
+              <label class="service-option">
+                <input type="radio" name="service" value="Kids' Cut – $20" required />
+                <span class="service-option__card">
+                  <strong>Kids' Cut</strong>
+                  <em>$20</em>
+                </span>
+              </label>
+              <label class="service-option">
+                <input type="radio" name="service" value="Grey Blending – $45" required />
+                <span class="service-option__card">
+                  <strong>Grey Blending</strong>
+                  <em>$45</em>
+                </span>
+              </label>
+              <label class="service-option">
+                <input type="radio" name="service" value="Scalp Treatment – $20" required />
+                <span class="service-option__card">
+                  <strong>Scalp Treatment</strong>
+                  <em>$20</em>
+                </span>
+              </label>
+            </div>
+            <p class="field-error hidden" id="serviceError">Please select a service.</p>
+            <div class="form-nav">
+              <button type="button" class="btn btn--primary" onclick="nextStep(1)">Next →</button>
+            </div>
+          </div>
+
+          <!-- Step 2: Barber & Date -->
+          <div class="form-step" id="step2">
+            <h3 class="form-step__title">Pick Your Barber & Time</h3>
+            <div class="barber-selector">
+              <label class="barber-option">
+                <input type="radio" name="barber" value="Marcus" required />
+                <span class="barber-option__card">
+                  <span class="barber-avatar">M</span>
+                  <strong>Marcus</strong>
+                  <span>Senior Barber</span>
+                </span>
+              </label>
+              <label class="barber-option">
+                <input type="radio" name="barber" value="Leon" required />
+                <span class="barber-option__card">
+                  <span class="barber-avatar">L</span>
+                  <strong>Leon</strong>
+                  <span>Fade Specialist</span>
+                </span>
+              </label>
+              <label class="barber-option">
+                <input type="radio" name="barber" value="Any Available" required />
+                <span class="barber-option__card">
+                  <span class="barber-avatar">✦</span>
+                  <strong>Any Available</strong>
+                  <span>First available</span>
+                </span>
+              </label>
+            </div>
+            <p class="field-error hidden" id="barberError">Please select a barber.</p>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date" required />
+                <p class="field-error hidden" id="dateError">Please choose a date.</p>
+              </div>
+              <div class="field">
+                <label for="time">Time</label>
+                <select id="time" name="time" required>
+                  <option value="" disabled selected>Select a time</option>
+                  <option>9:00 AM</option>
+                  <option>9:30 AM</option>
+                  <option>10:00 AM</option>
+                  <option>10:30 AM</option>
+                  <option>11:00 AM</option>
+                  <option>11:30 AM</option>
+                  <option>12:00 PM</option>
+                  <option>1:00 PM</option>
+                  <option>1:30 PM</option>
+                  <option>2:00 PM</option>
+                  <option>2:30 PM</option>
+                  <option>3:00 PM</option>
+                  <option>3:30 PM</option>
+                  <option>4:00 PM</option>
+                  <option>4:30 PM</option>
+                  <option>5:00 PM</option>
+                </select>
+                <p class="field-error hidden" id="timeError">Please choose a time.</p>
+              </div>
+            </div>
+            <div class="form-nav">
+              <button type="button" class="btn btn--ghost" onclick="prevStep(2)">← Back</button>
+              <button type="button" class="btn btn--primary" onclick="nextStep(2)">Next →</button>
+            </div>
+          </div>
+
+          <!-- Step 3: Details -->
+          <div class="form-step" id="step3">
+            <h3 class="form-step__title">Your Details</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" placeholder="James" required />
+                <p class="field-error hidden" id="firstNameError">First name is required.</p>
+              </div>
+              <div class="field">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Whitfield" required />
+                <p class="field-error hidden" id="lastNameError">Last name is required.</p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="james@email.com" required />
+              <p class="field-error hidden" id="emailError">Enter a valid email address.</p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone (optional)</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 555 000 0000" />
+            </div>
+            <div class="field">
+              <label for="notes">Notes for your barber (optional)</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="e.g. Keep it short on the sides, reference photo on Instagram..."></textarea>
+            </div>
+
+            <!-- Booking summary -->
+            <div class="booking-summary" id="bookingSummary"></div>
+
+            <div class="form-nav">
+              <button type="button" class="btn btn--ghost" onclick="prevStep(3)">← Back</button>
+              <button type="submit" class="btn btn--primary">Confirm Booking</button>
+            </div>
+          </div>
+
+          <!-- Success -->
+          <div class="form-step form-success hidden" id="stepSuccess">
+            <div class="success-icon">✓</div>
+            <h3>You're Booked!</h3>
+            <p id="successMsg"></p>
+            <p class="success-sub">A confirmation email is on its way. We look forward to seeing you.</p>
+            <button type="button" class="btn btn--primary" onclick="resetForm()">Book Another</button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__info">
+          <span class="section-tag">Find Us</span>
+          <h2 class="section-title">Come On In</h2>
+          <div class="info-block">
+            <h4>Address</h4>
+            <p>142 West Barker Street<br />Downtown District, NY 10001</p>
+          </div>
+          <div class="info-block">
+            <h4>Hours</h4>
+            <p>Monday – Friday: 9 AM – 7 PM<br />Saturday: 9 AM – 6 PM<br />Sunday: 10 AM – 4 PM</p>
+          </div>
+          <div class="info-block">
+            <h4>Contact</h4>
+            <p><a href="tel:+15550001234">(555) 000-1234</a><br /><a href="mailto:hello@bladeandco.com">hello@bladeandco.com</a></p>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn">Instagram</a>
+            <a href="#" class="social-btn">Facebook</a>
+            <a href="#" class="social-btn">Yelp</a>
+          </div>
+        </div>
+
+        <div class="contact__form-wrap">
+          <h3>Send a Message</h3>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="cName">Name</label>
+                <input type="text" id="cName" name="cName" placeholder="Your name" required />
+                <p class="field-error hidden" id="cNameError">Name is required.</p>
+              </div>
+              <div class="field">
+                <label for="cEmail">Email</label>
+                <input type="email" id="cEmail" name="cEmail" placeholder="your@email.com" required />
+                <p class="field-error hidden" id="cEmailError">Valid email required.</p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="cSubject">Subject</label>
+              <select id="cSubject" name="cSubject" required>
+                <option value="" disabled selected>What's this about?</option>
+                <option>Membership Enquiry</option>
+                <option>Group / Event Booking</option>
+                <option>Feedback</option>
+                <option>Press & Collaboration</option>
+                <option>Something Else</option>
+              </select>
+              <p class="field-error hidden" id="cSubjectError">Please choose a subject.</p>
+            </div>
+            <div class="field">
+              <label for="cMessage">Message</label>
+              <textarea id="cMessage" name="cMessage" rows="5" placeholder="What's on your mind?" required></textarea>
+              <p class="field-error hidden" id="cMessageError">Message can't be empty.</p>
+            </div>
+            <button type="submit" class="btn btn--primary">Send Message</button>
+            <p class="form-success-msg hidden" id="contactSuccess">✓ Message sent. We'll be in touch within 24 hours.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__logo">BLADE <span>&</span> CO.</p>
+      <p class="footer__copy">© 2025 Blade & Co. All rights reserved.</p>
+      <nav class="footer__nav">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#booking">Book</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
